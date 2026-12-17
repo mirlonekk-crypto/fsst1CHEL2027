@@ -14,3 +14,7 @@ while True:
     for event in events:
         if event.type == pygame.QUIT:
             exit()
+
+    fenster.fill("yellow")
+
+    pygame.display.flip()
