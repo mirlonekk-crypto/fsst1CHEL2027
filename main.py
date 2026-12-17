@@ -4,7 +4,10 @@ pygame.init()
 
 #Fenster
 RESOLUTION = (1024, 768)
-pygame.display.set_mode(RESOLUTION )
+screen = pygame.display.set_mode(RESOLUTION )
+
+#Player
+
 
 #Game loop
 while True:
@@ -15,6 +18,6 @@ while True:
         if event.type == pygame.QUIT:
             exit()
 
-    fenster.fill("yellow")
-
+    #Rendern
+    screen.fill((255, 255, 255))
     pygame.display.flip()
